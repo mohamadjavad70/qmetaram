@@ -1,0 +1,12 @@
+{
+  "tasks": [
+    {
+      "name": "Main Neuron",
+      "entry": "metarix/main.py"
+    },
+    {
+      "name": "Data Loader",
+      "entry": "data/load_data.py"
+    }
+  ]
+}

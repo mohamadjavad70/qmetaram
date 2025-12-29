@@ -1,0 +1,8 @@
+numpy>=2.0.0
+torch>=2.2.0
+transformers>=4.39.0
+datasets
+quspin
+parallel-sparse-tools
+thinc
+blis
